@@ -1,0 +1,80 @@
+#navbar {
+    height: 80px;
+    width: 100%;
+    background-color: #000000;
+}
+
+#navbar a {
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 25px;
+    display: inline-block;
+    margin-left: 20px;
+    padding: 25px;
+}
+
+#navbar a:hover {
+    color: #ffffff;
+    background-color: #444444;
+}
+
+#slider {
+    height: 350px;
+    width: 100%;
+    background-color: #111111;
+    display: flex;
+    color: #ffffff;
+}
+
+#left {
+    height: 100%;
+    width: 60%;
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+#right {
+    height: 100%;
+    width: 40%;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+#top {
+    height: 50%;
+    width: 100%;
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+#bottom {
+    height: 50%;
+    width: 100%;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+#top-left {
+    height: 100%;
+    width: 50%;
+    background-color: #262626;
+    color: #ffffff;
+}
+
+#top-right {
+    height: 100%;
+    width: 50%;
+    background-color: #303030;
+    color: #ffffff;
+}
+
+footer {
+    height: 60px;
+    width: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
