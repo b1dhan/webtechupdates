@@ -15,7 +15,7 @@
                 width: 500px;
                 border: 2px solid blue;
             }
-        }
+        }   
 
         @media (max-width: 700px){
             #iphone{
@@ -24,11 +24,28 @@
             }
         }
 
+        input{
+            padding: 15px;
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        @media (max-width: 550px){
+            input{
+                width: 90%;
+                margin-top: 5px;
+            }
+        }
         </style>
     <title>Media Query</title>
 </head>
 <body>
-    <img id="iphone" src="images/iphoneflat.png" id="profile_pic" alt="profile">
-    
+    <img id="iphone" src="images/iphoneflat.png" alt="profile"> <br> <br>
+    <input type="text" name="firstname" placeholder="Enter your name">
+    <input type="text" name="lastname" placeholder="Enter your lastname">
+    <input type="email" name="email" placeholder="Enter your email">
+    <input type="password" name="password" placeholder="Enter your password">
+    <input type="submit" name="submit" value="Submit">
+
 </body>
 </html>
